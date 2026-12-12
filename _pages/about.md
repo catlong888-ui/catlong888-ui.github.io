@@ -22,7 +22,7 @@ latest_posts:
 
 I am currently pursuing my master's degree at **[Northwestern Polytechnical University (NPU)](https://www.nwpu.edu.cn/)** under the supervision of Prof. [Xuetao Gan](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ).
 
-Under his guidance, I have been involved in research on **integrated photonics and functional photonic devices**, gaining experience in device design, electromagnetic simulations, nanofabrication, and experimental characterization. I am particularly interested in optical micro- and nanocavities, nonlinear photonics, and heterogeneous photonic integration.
+I have been involved in research on **integrated photonics and functional photonic devices**, gaining experience in device design, electromagnetic simulations, nanofabrication, and experimental characterization. I am particularly interested in optical micro- and nanocavities, nonlinear photonics, and heterogeneous photonic integration.
 
 Our recent work includes the development of multimode topological photonic crystal nanobeam cavities and their applications in on-chip nonlinear frequency conversion. We are also exploring high-Q nanophotonic devices on the tantalum pentoxide (Ta₂O₅) platform and new device functionalities enabled by heterogeneous photonic integration.
 

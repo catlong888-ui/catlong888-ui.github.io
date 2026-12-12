@@ -9,11 +9,11 @@ nav: false
 ## 教育经历
 
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.25rem 1rem;">
-  <strong><a href="https://www.nwpu.edu.cn/">西北工业大学</a></strong>
+  <strong>西北工业大学</strong>
   <span>2024.09 – 2027.04（预计）</span>
 </div>
 
-光电信息工程，硕士研究生 · GPA：3.9/5.0  
+光电信息工程，硕士研究生  
 导师：[甘雪涛](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ)教授
 
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.25rem 1rem;">
@@ -21,7 +21,7 @@ nav: false
   <span>2020.09 – 2024.06</span>
 </div>
 
-光电信息科学与工程，学士 · 专业排名：6/59
+光电信息科学与工程，学士
 
 ## 科研经历
 

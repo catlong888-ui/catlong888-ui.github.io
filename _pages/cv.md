@@ -9,11 +9,11 @@ nav_order: 3
 ## Education
 
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.25rem 1rem;">
-  <strong><a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a></strong>
+  <strong>Northwestern Polytechnical University</strong>
   <span>Sep. 2024 – Apr. 2027 (expected)</span>
 </div>
 
-Master's student in Optoelectronic Information Engineering · GPA: 3.9/5.0  
+Master's student in Optoelectronic Information Engineering  
 Advisor: Prof. [Xuetao Gan](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ)
 
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.25rem 1rem;">
@@ -21,7 +21,7 @@ Advisor: Prof. [Xuetao Gan](https://scholar.google.com/citations?hl=en&user=2-zL
   <span>Sep. 2020 – Jun. 2024</span>
 </div>
 
-Bachelor's degree in Optoelectronic Information Science and Engineering · Rank: 6/59
+Bachelor's degree in Optoelectronic Information Science and Engineering
 
 ## Research Experience
 
