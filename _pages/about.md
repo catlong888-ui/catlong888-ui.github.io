@@ -4,6 +4,11 @@ title: Home
 permalink: /
 subtitle: Master's Student · <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>
 
+profile:
+  align: right
+  image: profile.jpg
+  image_circular: false
+  
 selected_papers: false
 social: false
 

@@ -5,6 +5,11 @@ permalink: /zh-cn/
 lang: zh-CN
 nav: false
 subtitle: 西北工业大学 · 硕士研究生
+profile:
+  align: right
+  image: profile.jpg
+  image_circular: false
+  
 selected_papers: false
 social: false
 announcements:
