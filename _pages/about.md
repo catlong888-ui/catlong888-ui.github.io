@@ -4,11 +4,6 @@ title: Home
 permalink: /
 subtitle: Master's Student · <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>
 
-profile:
-  align: right
-  image: profile.jpg
-  image_circular: false
-  
 selected_papers: false
 social: false
 
@@ -25,11 +20,16 @@ latest_posts:
 
 [<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn)
 
-I am currently pursuing my master's degree at **[Northwestern Polytechnical University (NPU)](https://www.nwpu.edu.cn/)** under the supervision of Prof. [Xuetao Gan](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ).
-
-I have been involved in research on **integrated photonics and functional photonic devices**, gaining experience in device design, electromagnetic simulations, nanofabrication, and experimental characterization. I am particularly interested in optical micro- and nanocavities, nonlinear photonics, and heterogeneous photonic integration.
-
-Our recent work includes the development of multimode topological photonic crystal nanobeam cavities and their applications in on-chip nonlinear frequency conversion. We are also exploring high-Q nanophotonic devices on the tantalum pentoxide (Ta₂O₅) platform and new device functionalities enabled by heterogeneous photonic integration.
+<div class="personal-intro" style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:1.5rem;margin:0.5rem 0 1.75rem;">
+  <div style="flex:1 1 440px;min-width:0;">
+    <p>I am currently pursuing my master's degree at <strong><a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University (NPU)</a></strong> under the supervision of Prof. <a href="https://scholar.google.com/citations?hl=en&amp;user=2-zLVxsAAAAJ">Xuetao Gan</a>.</p>
+    <p>I have been involved in research on <strong>integrated photonics and functional photonic devices</strong>, gaining experience in device design, electromagnetic simulations, nanofabrication, and experimental characterization. I am particularly interested in optical micro- and nanocavities, nonlinear photonics, and heterogeneous photonic integration.</p>
+    <p style="margin-bottom:0;">Our recent work includes the development of multimode topological photonic crystal nanobeam cavities and their applications in on-chip nonlinear frequency conversion. We are also exploring high-Q nanophotonic devices on the tantalum pentoxide (Ta₂O₅) platform and new device functionalities enabled by heterogeneous photonic integration.</p>
+  </div>
+  <div style="flex:0 1 220px;max-width:100%;margin-inline:auto;">
+    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of Kelong Wu" loading="eager" style="display:block;width:auto;height:auto;max-width:100%;max-height:285px;object-fit:contain;border-radius:5px;margin:0 auto;">
+  </div>
+</div>
 
 ## Research Interests
 
