@@ -33,6 +33,11 @@ My research focuses on the design, fabrication, and experimental characterizatio
 
 ## News
 
-| Date | Updates |
-|:---|:---|
-| Dec. 2026 | Our work on topological photonic crystal nanobeam cavities has been accepted for publication in **Photonics Research**. |
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1.5rem;row-gap:0.25rem;margin:0.75rem 0 1.5rem;">
+  <div style="flex:0 0 7rem;white-space:nowrap;"><strong>Dec. 2026</strong></div>
+  <div style="flex:1 1 260px;min-width:0;">Our paper “<a href="https://doi.org/10.1364/PRJ.611725">Topological photonic crystal nanobeam cavity with multiple resonant modes</a>” has been accepted by <strong>Photonics Research</strong>.</div>
+</div>
+
+## Selected Publications
+
+{% include personal_publications.liquid %}

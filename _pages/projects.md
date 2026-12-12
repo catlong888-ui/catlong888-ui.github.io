@@ -3,7 +3,7 @@ layout: page
 title: Research
 permalink: /projects/
 description: Research in integrated photonics and nanophotonic devices.
-nav: true
+nav: false
 nav_order: 1
 ---
 

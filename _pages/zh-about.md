@@ -28,6 +28,11 @@ latest_posts:
 
 ## 最新动态
 
-| 时间 | 动态 |
-|:---|:---|
-| 2026年12月 | 关于拓扑光子晶体纳米梁腔的研究成果已被 **Photonics Research** 接收。 |
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1.5rem;row-gap:0.25rem;margin:0.75rem 0 1.5rem;">
+  <div style="flex:0 0 7rem;white-space:nowrap;"><strong>2026年12月</strong></div>
+  <div style="flex:1 1 260px;min-width:0;">我们的论文《<a href="https://doi.org/10.1364/PRJ.611725">Topological photonic crystal nanobeam cavity with multiple resonant modes</a>》已被 <strong>Photonics Research</strong> 接收。</div>
+</div>
+
+## 精选论文
+
+{% include personal_publications.liquid %}
