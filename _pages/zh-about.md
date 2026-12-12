@@ -15,9 +15,11 @@ latest_posts:
 
 [<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn)
 
-我目前就读于西北工业大学，攻读硕士学位，师从[甘雪涛](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ)教授。
+我目前在**[西北工业大学](https://www.nwpu.edu.cn/)**攻读硕士学位，师从[甘雪涛](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ)教授。
 
-我的研究主要围绕集成光子器件的设计、制备及实验表征展开，重点关注光学纳米腔与非线性频率转换，同时对异质光子集成感兴趣。
+在导师的指导下，我主要参与**集成光子学与功能光子器件**相关研究，并积累了器件设计、电磁场仿真、微纳加工及实验表征方面的经验。研究兴趣主要包括光学微纳腔、非线性光子学与异质光子集成。
+
+我们近期开展的研究工作包括多模拓扑光子晶体纳米梁腔的设计及其在片上非线性频率转换中的应用。此外，我们也在探索基于氧化钽（Ta₂O₅）平台的高品质因子纳米光子器件，并关注通过异质光子集成实现新型器件功能。
 
 ## 研究兴趣
 
