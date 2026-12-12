@@ -18,9 +18,9 @@ latest_posts:
   limit: 3
 ---
 
-[<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn) &nbsp; [<i class="fa-brands fa-github" aria-hidden="true"></i> GitHub](https://github.com/catlong888-ui) &nbsp; [<i class="fa-solid fa-file-lines" aria-hidden="true"></i> CV]({{ '/cv/' | relative_url }})
+[<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn)
 
-I am currently a master's student at Northwestern Polytechnical University, under the supervision of Prof. Xuetao Gan. Before joining NPU, I received my bachelor's degree in Optoelectronic Information Science and Engineering from Xi'an Shiyou University.
+I am currently a master's student at Northwestern Polytechnical University, under the supervision of Prof. [Xuetao Gan](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ).
 
 My research focuses on the design, fabrication, and experimental characterization of integrated photonic devices, with an emphasis on optical nanocavities and nonlinear frequency conversion. I am also interested in heterogeneous photonic integration.
 

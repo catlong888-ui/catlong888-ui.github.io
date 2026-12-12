@@ -13,9 +13,9 @@ latest_posts:
   enabled: false
 ---
 
-[<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn) &nbsp; [<i class="fa-brands fa-github" aria-hidden="true"></i> GitHub](https://github.com/catlong888-ui) &nbsp; [<i class="fa-solid fa-file-lines" aria-hidden="true"></i> 个人简历]({{ '/zh-cn/cv/' | relative_url }})
+[<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn)
 
-我目前就读于西北工业大学，攻读硕士学位，师从甘雪涛教授。本科毕业于西安石油大学光电信息科学与工程专业。
+我目前就读于西北工业大学，攻读硕士学位，师从[甘雪涛](https://scholar.google.com/citations?hl=en&user=2-zLVxsAAAAJ)教授。
 
 我的研究主要围绕集成光子器件的设计、制备及实验表征展开，重点关注光学纳米腔与非线性频率转换，同时对异质光子集成感兴趣。
 
