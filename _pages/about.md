@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Master's Student at <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>
+subtitle: Master's Student · <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>
 
 selected_papers: false
 social: false
@@ -18,19 +18,21 @@ latest_posts:
   limit: 3
 ---
 
-I am currently a master's student at Northwestern Polytechnical University, under the supervision of Prof. Xuetao Gan. My research interests lie in integrated photonics, nanophotonic devices, and nonlinear optics.
+[<i class="fa-solid fa-envelope" aria-hidden="true"></i> klwu@mail.nwpu.edu.cn](mailto:klwu@mail.nwpu.edu.cn) &nbsp; [<i class="fa-brands fa-github" aria-hidden="true"></i> GitHub](https://github.com/catlong888-ui) &nbsp; [<i class="fa-solid fa-file-lines" aria-hidden="true"></i> CV]({{ '/cv/' | relative_url }})
 
-My current research focuses on the design, fabrication, and experimental characterization of on-chip optical nanocavities, with an emphasis on photonic crystal nanobeam cavities, high-Q photonic devices, and nonlinear frequency conversion. I am also interested in heterogeneous photonic integration and the development of functional photonic integrated circuits.
+I am currently a master's student at Northwestern Polytechnical University, under the supervision of Prof. Xuetao Gan. Before joining NPU, I received my bachelor's degree in Optoelectronic Information Science and Engineering from Xi'an Shiyou University.
+
+My research focuses on the design, fabrication, and experimental characterization of integrated photonic devices, with an emphasis on optical nanocavities and nonlinear frequency conversion. I am also interested in heterogeneous photonic integration.
 
 ## Research Interests
 
-- Integrated photonics and photonic integrated circuits
-- Optical micro- and nanocavities
-- Nonlinear and frequency-conversion devices
+- Integrated photonics and photonic devices
+- High-Q optical micro- and nanocavities
+- Nonlinear integrated photonics
 - Heterogeneous photonic integration
 
-## Education
+## News
 
-**Northwestern Polytechnical University** — Master's student in Optoelectronic Information Engineering (expected 2027)
-
-**Xi'an Shiyou University** — Bachelor's degree in Optoelectronic Information Science and Engineering
+| Date | Updates |
+|:---|:---|
+| Dec. 2026 | Our work on topological photonic crystal nanobeam cavities has been accepted for publication in **Photonics Research**. |
