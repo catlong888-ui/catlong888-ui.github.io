@@ -7,6 +7,6 @@ nav: false
 description: 期刊论文与科研成果。
 ---
 
-## 期刊论文
+## 2026
 
-论文列表待完善。
+{% include personal_publications.liquid %}

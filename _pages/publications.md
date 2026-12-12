@@ -7,6 +7,6 @@ nav: true
 nav_order: 2
 ---
 
-## Journal Articles
+## 2026
 
-Publication list coming soon.
+{% include personal_publications.liquid %}
