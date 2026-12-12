@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: 科学研究
 permalink: /zh-cn/projects/

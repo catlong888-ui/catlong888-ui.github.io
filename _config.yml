@@ -72,7 +72,7 @@ al_folio:
     allow_remote_loader: false
   features:
     cv:
-      enabled: true
+      enabled: false
     distill:
       enabled: true
   compat:
@@ -143,10 +143,10 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
-  enabled: true
+  enabled: false
   max_related: 5
 
 # Giscus comments (RECOMMENDED)
@@ -220,6 +220,10 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - requirements.txt
+  - test/
+  - _pages/zh-projects.md
+  - _pages/projects.md
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/
